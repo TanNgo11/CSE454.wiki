@@ -1,12 +1,27 @@
-Tạo Wiki
-Giao diện web GitHub
-GitHub hỗ trợ nhiều tính năng bổ sung trong Markdown giúp bạn tham khảo và liên
-kết với mọi người. Nếu bạn muốn gửi nhận xét về ai đó, bạn có thể thêm ký hiệu
-@ vào trước tên của họ: Này @kneath - hãy yêu chiếc áo len của bạn!
-Nhưng tôi phải thừa nhận rằng danh sách nhiệm vụ là thứ tôi yêu thích nhất:
-Đây là một mục hoàn chỉnh
-Đây là mục chưa hoàn chỉnh
-Khi đưa danh sách nhiệm vụ vào nhận xét đầu tiên của Vấn đề, bạn sẽ thấy thanh tiến trình
-hữu ích trong danh sách vấn đề của mình. Nó cũng hoạt động trong Yêu cầu kéo!
-Và tất nhiên là biểu tượng cảm xúc!
+
+GitHub supports many extras in Markdown that help you reference and link to people. If you ever want to direct a comment at someone, you can prefix their name with an @ symbol: Hey @kneath - love your sweater!
+
+But I have to admit, tasks lists are my favorite:
+- [ ] This is a complete item
+- [x] This is an incomplete item
+
+When you include a task list in the first comment of an Issue, you will see a helpful progress bar in your list of issues. It works in Pull Requests, too!
+
+And, of course emoji!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 

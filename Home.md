@@ -1,4 +1,4 @@
-GitHub supports many extras in Markdown that help you reference and link to people. If you ever want to direct a comment at someone, you can prefix their name with an @ symbol: Hey [@tan](https://github.com/TanNgo11/CSE454/wiki/Home/_edit) - love your sweater!
+GitHub supports many extras in Markdown that help you reference and link to people. If you ever want to direct a comment at someone, you can prefix their name with an @ symbol: Hey [@Kneath](https://github.com/TanNgo11/CSE454/wiki/Home/_edit) - love your sweater!
 
 But I have to admit, tasks lists are my favorite:
 - [x] This is a complete item
